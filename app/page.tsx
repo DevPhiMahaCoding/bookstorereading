@@ -682,7 +682,7 @@ export default function Home() {
                             <div className="mb-4 aspect-video rounded-lg overflow-hidden bg-gray-200">
                                 <img src={review.image} alt={review.tag} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
                             </div>
-                            <p className="text-gray-600 italic mb-4 text-sm flex-1">"{review.text}"</p>
+                            <p className="text-gray-600 italic mb-4 text-sm flex-1">&quot;{review.text}&quot;</p>
                             <div className="mt-auto flex items-center gap-3">
                                 <div className="w-8 h-8 rounded-full bg-blue-600 flex items-center justify-center text-white text-[10px] font-bold">
                                     {review.name.charAt(0)}
@@ -784,23 +784,25 @@ export default function Home() {
                         </div>
                         <form className="grid grid-cols-1 md:grid-cols-2 gap-4">
                             <div className="space-y-2">
-                                <label className="text-xs font-bold text-gray-700 uppercase tracking-wider ml-1">Your Name</label>
-                                <input type="text" placeholder="Enter your full name" className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition-all bg-white" />
+                                <label htmlFor="user-name" className="text-xs font-bold text-gray-700 uppercase tracking-wider ml-1">Your Name</label>
+                                <input id="user-name" type="text" placeholder="Enter your full name" className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition-all bg-white" />
                             </div>
                             <div className="space-y-2">
-                                <label className="text-xs font-bold text-gray-700 uppercase tracking-wider ml-1">Product Category</label>
-                                <select className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition-all bg-white cursor-pointer">
+                                <label htmlFor="product-category" className="text-xs font-bold text-gray-700 uppercase tracking-wider ml-1">Product Category</label>
+                                <select id="product-category" title="Product Category" className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2
+                                  focus:ring-blue-500 focus:border-blue-500 outline-none transition-all bg-white cursor-pointer">
                                     <option value="">Select Category</option>
                                     <option value="laptop">Labtop & Desktop IT</option>
                                     <option value="books">Books & Education</option>
                                     <option value="stationery">Premium Stationery</option>
                                     <option value="other">Other Service</option>
-                                </select>
+                                </select> 
                             </div>
                             <div className="md:col-span-2 space-y-2">
-                                <label className="text-xs font-bold text-gray-700 uppercase tracking-wider ml-1">Upload Product/Labtop Image</label>
+                                <label htmlFor="image-upload" className="text-xs font-bold text-gray-700 uppercase tracking-wider ml-1">Upload Product/Labtop Image</label>
                                 <div className="relative group/upload cursor-pointer">
                                     <input 
+                                        id="image-upload"
                                         type="file" 
                                         className="absolute inset-0 w-full h-full opacity-0 cursor-pointer z-20" 
                                     />
@@ -816,8 +818,8 @@ export default function Home() {
                                 </div>
                             </div>
                             <div className="md:col-span-2 space-y-2">
-                                <label className="text-xs font-bold text-gray-700 uppercase tracking-wider ml-1">Your Labtop/Book Review</label>
-                                <textarea rows={3} placeholder="What did you love about your purchase? (mention your Labtop model here if possible)" className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition-all bg-white"></textarea>
+                                <label htmlFor="review-textarea" className="text-xs font-bold text-gray-700 uppercase tracking-wider ml-1">Your Labtop/Book Review</label>
+                                <textarea id="review-textarea" rows={3} placeholder="What did you love about your purchase? (mention your Labtop model here if possible)" className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition-all bg-white"></textarea>
                             </div>
                             <div className="md:col-span-2 pt-2">
                                 <button type="button" className="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 rounded-xl transition-all shadow-md hover:shadow-lg active:scale-[0.98] flex items-center justify-center gap-2">

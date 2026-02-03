@@ -104,10 +104,7 @@ export function Header() {
           <ul className="flex items-center gap-8 py-3 text-sm font-medium text-gray-800 overflow-x-auto">
             {NAV_ITEMS.map((item) => (
               <li key={item.label}>
-                <Link 
-                  href={item.href} 
-                  className={`hover:text-blue-600 whitespace-nowrap transition-colors ${item.className || ""}`} 
-                >
+                <Link href={item.href} className="hover:text-blue-600 whitespace-nowrap transition-colors">
                   {item.label}
                 </Link>
               </li>

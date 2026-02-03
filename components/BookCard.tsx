@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-unused-vars */
 "use client";
 /* eslint-disable @next/next/no-img-element */
 import React from "react";
@@ -34,7 +35,8 @@ export function BookCard({
   className,
   isSale,
   isStationery,
-  isBookPromotion,  
+  isBookPromotion,
+  
 }: BookCardProps) {
   const [isAdding, setIsAdding] = React.useState(false);
 
